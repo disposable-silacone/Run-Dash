@@ -1,0 +1,9 @@
+{
+  "access_token": "paste-long-lived-access-token",
+  "refresh_token": "paste-refresh-token",
+  "expires_at": 1710000000,
+  "scope": "read activity:read_all",
+  "comment": "scope = space-separated string from Strava token response (optional if you paste manually). Must include activity:read_all for private activities / streams.",
+  "client_id": "",
+  "client_secret": ""
+}

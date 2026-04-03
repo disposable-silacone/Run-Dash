@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RunScope</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.2.0/dist/chartjs-plugin-zoom.min.js" crossorigin="anonymous"></script>
+  <script>
+    (function () {
+      var C = window.Chart;
+      var Z = window.ChartZoom || window["chartjs-plugin-zoom"];
+      if (C && Z) {
+        C.register(Z.default || Z);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+  <header class="top">
+    <h1>RunScope</h1>
+    <nav>
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/activities">Activities</a>
+      <a href="#/gear">Gear</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
